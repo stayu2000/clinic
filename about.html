@@ -24,10 +24,14 @@
   <meta property="og:url" content="https://spinekneebs.com/about.html" />
   <meta property="og:site_name" content="무척바른한의원" />
   <meta property="og:image" content="https://spinekneebs.com/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="무척바른한의원 — 평일 20시 야간진료 · 추나 특화 · 부산 광안역" />
   <meta property="og:locale" content="ko_KR" />
 
   <!-- ===== Twitter Card ===== -->
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://spinekneebs.com/og-image.jpg" />
   <meta name="twitter:title" content="원장 소개 | 김현용 대표원장" />
   <meta name="twitter:description" content="김현용 대표원장의 약력과 네 가지 진료 원칙." />
 
@@ -177,11 +181,52 @@
     <section class="section" id="doctor">
       <div class="wrap">
         <div class="doctor">
-          <div class="portrait reveal">
-            <!-- TODO: 대표원장 사진 파일을 준비해 아래 img 로 교체
-                 <img src="doctor.jpg" alt="무척바른한의원 김현용 대표원장" /> -->
-            <span class="p-text">김현용 대표원장</span>
-            <span class="p-sub">사진 준비 중</span>
+          <div class="portrait portrait--art" data-reveal>
+            <div class="portrait-frame">
+              <div class="portrait-top">
+                <span class="p-index">Portrait — 01</span>
+                <span class="p-mark">MCB</span>
+              </div>
+
+              <div class="portrait-art">
+                <svg viewBox="0 0 220 300" fill="none" aria-hidden="true" focusable="false">
+                  <g stroke="currentColor" stroke-width="1" stroke-linecap="round">
+                    <path class="art-path art-axis" pathLength="1" d="M110 4 V296" opacity=".28" />
+                    <circle class="art-path art-ring" pathLength="1" cx="110" cy="150" r="72" opacity=".16" />
+                    <g class="art-spine" opacity=".62">
+                      <path class="art-path" pathLength="1" d="M102.0 18.0 H118.0" />
+                      <path class="art-path" pathLength="1" d="M100.4 31.2 H119.6" />
+                      <path class="art-path" pathLength="1" d="M97.5 44.4 H122.5" />
+                      <path class="art-path" pathLength="1" d="M94.0 57.6 H126.0" />
+                      <path class="art-path" pathLength="1" d="M90.3 70.8 H129.7" />
+                      <path class="art-path" pathLength="1" d="M86.5 84.0 H133.5" />
+                      <path class="art-path" pathLength="1" d="M83.1 97.2 H136.9" />
+                      <path class="art-path" pathLength="1" d="M80.1 110.4 H139.9" />
+                      <path class="art-path" pathLength="1" d="M77.9 123.6 H142.1" />
+                      <path class="art-path" pathLength="1" d="M76.5 136.8 H143.5" />
+                      <path class="art-path" pathLength="1" d="M76.0 150.0 H144.0" />
+                      <path class="art-path" pathLength="1" d="M76.5 163.2 H143.5" />
+                      <path class="art-path" pathLength="1" d="M77.9 176.4 H142.1" />
+                      <path class="art-path" pathLength="1" d="M80.1 189.6 H139.9" />
+                      <path class="art-path" pathLength="1" d="M83.1 202.8 H136.9" />
+                      <path class="art-path" pathLength="1" d="M86.5 216.0 H133.5" />
+                      <path class="art-path" pathLength="1" d="M90.3 229.2 H129.7" />
+                      <path class="art-path" pathLength="1" d="M94.0 242.4 H126.0" />
+                      <path class="art-path" pathLength="1" d="M97.5 255.6 H122.5" />
+                      <path class="art-path" pathLength="1" d="M100.4 268.8 H119.6" />
+                      <path class="art-path" pathLength="1" d="M102.0 282.0 H118.0" />
+                    </g>
+                  </g>
+                  <circle class="art-dot" cx="110" cy="150" r="2.6" fill="currentColor" />
+                </svg>
+              </div>
+
+              <div class="portrait-foot">
+                <p class="p-name">김현용</p>
+                <p class="p-role">한의사 · 대표원장</p>
+                <p class="p-latin">Mucheokbareun Clinic · Busan</p>
+              </div>
+            </div>
           </div>
 
           <div class="doctor-info reveal">
@@ -265,7 +310,7 @@
 
         <div class="reviews-grid">
           <div class="review-cell reveal">
-            <p class="review-count">234</p>
+            <p class="review-count" data-count="234">234</p>
             <p class="review-count-label">네이버 지도 리뷰 · 2026-12-11 기준</p>
             <p class="review-text">광안역점에 등록된 리뷰입니다. 진료 후 남겨 주신 평가를 네이버 지도에서 바로 보실 수 있습니다.</p>
             <a class="link-arrow" href="https://map.naver.com/p/search/%EB%AC%B4%EC%B2%99%EB%B0%94%EB%A5%B8%ED%95%9C%EC%9D%98%EC%9B%90/place/1190663886" target="_blank" rel="noopener">
@@ -276,11 +321,17 @@
             </a>
           </div>
 
-          <div class="review-cell reveal">
-            <!-- TODO: 실제 후기(동의 받은 내용)가 준비되면 이 자리에 넣어 주세요. 확인되지 않은 후기는 임의로 넣지 않았습니다. -->
-            <p class="review-ph-title">환자 후기</p>
-            <p class="review-text">이 영역은 실제 환자분 후기(동의를 받은 내용)로 채워 주세요. 확인되지 않은 후기를 임의로 넣지 않았습니다.</p>
-            <span class="review-ph-note">교체 예정</span>
+          <div class="review-cell reveal" style="--d:120ms">
+            <!-- 후기 원문(동의 받은 내용)이 준비되면 이 자리에 인용으로 넣어 주세요. 확인되지 않은 후기는 임의로 넣지 않았습니다. -->
+            <p class="review-note-label">About Reviews</p>
+            <p class="review-note-title">후기는 네이버 지도에 남겨 주신<br />실제 내원 후기로만 안내합니다</p>
+            <p class="review-text">개인의 경과에 따라 치료 반응은 다를 수 있습니다. 지금의 상태에 맞는 안내는 진료에서 직접 확인하시는 편이 가장 정확합니다.</p>
+            <a class="link-arrow" href="treatments.html">
+              진료 안내 보기
+              <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
           </div>
         </div>
       </div>
