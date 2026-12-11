@@ -22,3 +22,6 @@ Allow: /
 
 User-agent: Yeti
 Allow: /
+
+# 사이트맵
+Sitemap: https://spinekneebs.com/sitemap.xml

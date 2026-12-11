@@ -2,7 +2,7 @@
 /* =====================================================================
    무척바른한의원 — 공통 스타일시트
    에디토리얼 클리닉 디자인 시스템 (이모지 없음, 장식 최소, 헤어라인 중심)
-   페이지: index.html / treatments.html / about.html / location.html
+   페이지: index.html / treatments.html / about.html / location.html / 404.html
    ===================================================================== */
 
 /* ---------------------------------------------------------------------
@@ -1232,7 +1232,66 @@ body.menu-open { overflow: hidden; }
 }
 
 /* ---------------------------------------------------------------------
-   19. Responsive
+   19. 404
+   --------------------------------------------------------------------- */
+.e404 .page-hero-desc a {
+  border-bottom: 1px solid var(--line-2);
+  transition: color .3s var(--ease), border-color .3s var(--ease);
+}
+.e404 .page-hero-desc a:hover { color: var(--bronze); border-color: var(--bronze); }
+
+.e404-actions {
+  display: flex; flex-wrap: wrap;
+  gap: 12px 16px;
+}
+
+.e404-paths {
+  margin-top: clamp(40px, 4.6vw, 62px);
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid var(--line-2);
+}
+.e404-path {
+  display: block;
+  padding: 26px clamp(18px, 2.4vw, 34px) 30px 0;
+  border-right: 1px solid var(--line);
+}
+.e404-path:last-child { border-right: 0; }
+.e404-path span {
+  display: block;
+  font-family: var(--latin);
+  font-size: .68rem; letter-spacing: .22em;
+  color: var(--bronze-text);
+  font-variant-numeric: lining-nums tabular-nums;
+}
+.e404-path strong {
+  display: block; margin-top: 12px;
+  font-family: var(--serif); font-weight: 400;
+  font-size: 1.06rem; letter-spacing: -.02em;
+  color: var(--ink);
+  transition: color .3s var(--ease);
+}
+.e404-path:hover strong { color: var(--bronze); }
+.e404-path em {
+  display: block; margin-top: 7px;
+  font-style: normal;
+  font-size: .82rem; line-height: 1.75;
+  color: var(--ink-3);
+}
+
+@media (max-width: 720px) {
+  .e404-paths { grid-template-columns: 1fr; }
+  .e404-path {
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+    padding: 22px 0 24px;
+  }
+  .e404-path:last-child { border-bottom: 0; }
+  .e404-actions .btn-solid,
+  .e404-actions .btn-line { width: 100%; }
+}
+
+/* ---------------------------------------------------------------------
+   20. Responsive
    --------------------------------------------------------------------- */
 @media (max-width: 1100px) {
   .treat-cards { grid-template-columns: repeat(3, 1fr); }
