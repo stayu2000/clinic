@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="무척바른한의원">
   <title>무척바른한의원</title>
-  <rect width="64" height="64" rx="13" fill="#1A1917"/>
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M15 20.5h34M32 20.5v9.2" stroke="#F1EDE5" stroke-width="4.6"/>
-    <rect x="21.6" y="33.6" width="20.8" height="20" stroke="#B6A184" stroke-width="4.4"/>
+  <rect width="64" height="64" rx="14" fill="#1A1917"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M17.5 19.5h29M32 19.5v8" stroke="#F1EDE5" stroke-width="3.6"/>
+    <rect x="23.5" y="32" width="17" height="16.5" stroke="#B6A184" stroke-width="3.8"/>
   </g>
 </svg>
