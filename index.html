@@ -9,6 +9,7 @@
        무척바른한의원 — 메인 페이지
        정보 기준: 2026-12-11 (노션 운영 위키, 네이버 플레이스, 카카오맵, 한방병원 의료진 소개)
        예약 링크: 네이버 예약 (bizes/893812) — 2026-12-11 실제 접속 확인
+       구조: 2026-12-11 건축적 비대칭 레이아웃 (엣지 블리드 · 계단식 매스 · 아치 개구부 · 겹침)
        ===================================================================== -->
 
   <!-- ===== SEO 기본 태그 ===== -->
@@ -183,23 +184,26 @@
 
   <main id="main">
 
-    <!-- ===== 히어로 ===== -->
+    <!-- ===== 히어로 — 어둠의 매스와 빛의 벽이 58%에서 만나고, 타이포가 그 경계를 가로지른다 ===== -->
     <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-media" aria-hidden="true">
+      <div class="hero-wall" aria-hidden="true">
         <img src="assets/hero-mood.jpg" width="1672" height="941" alt="" fetchpriority="high" decoding="async" />
       </div>
-      <span class="hero-rule" aria-hidden="true"></span>
+      <span class="hero-edge" aria-hidden="true"></span>
 
       <div class="wrap">
-        <div class="hero-inner">
+        <div class="hero-grid">
+          <p class="hero-eyebrow"><span class="he-line" aria-hidden="true"></span><span>평일 야간진료 · 광안역 3번 출구 34m</span></p>
+
+          <h1 id="hero-title" data-reveal>
+            <span class="h1-line h1-line--a">퇴근이 늦어도,</span>
+            <span class="h1-line h1-line--b"><em>진료는 여덟 시까지</em></span>
+          </h1>
+
+          <div class="hero-divider" data-rule aria-hidden="true"></div>
+
           <div class="hero-copy">
-            <p class="hero-eyebrow"><span class="he-line" aria-hidden="true"></span><span>평일 야간진료 · 광안역 3번 출구 34m</span></p>
-            <h1 id="hero-title" data-reveal>
-              퇴근이 늦어도,<br />
-              <em>진료는 여덟 시까지</em>
-            </h1>
-            <div class="hero-divider" data-rule aria-hidden="true"></div>
-            <p class="hero-lede" data-reveal style="--d:140ms">
+            <p class="hero-lede" data-reveal>
               허리와 목, 어깨와 무릎의 통증. 아픈 곳만 잠시 덮기보다 왜 아팠는지부터 살피는
               한방 진료를 합니다. 추나·약침·침·부항과 맞춤 첩약으로, 평일에는 밤 8시까지
               광안역 3번 출구 앞에서 진료합니다.
@@ -220,127 +224,118 @@
             </div>
             <p class="hero-note" data-reveal style="--d:280ms">김현용 대표원장 직접 진료 · 주차 1시간 지원</p>
           </div>
-
-          <aside class="hero-panel" aria-label="진료시간 안내" data-reveal style="--d:120ms">
-            <div class="panel-head">
-              <h2>진료시간</h2>
-              <span>Clinic Hours</span>
-            </div>
-            <p class="panel-today" data-today hidden></p>
-            <dl class="panel-rows">
-              <div><dt>월 – 금</dt><dd>09:30 – 20:00<b>야간</b></dd></div>
-              <div><dt>토요일</dt><dd>09:30 – 14:00</dd></div>
-              <div><dt>일요일 · 공휴일</dt><dd class="is-closed">휴진</dd></div>
-            </dl>
-            <p class="panel-note">
-              점심시간 12:30 – 14:00 (토요일 제외)<br />
-              임시·대체공휴일은 18:00까지 진료
-            </p>
-            <a class="panel-reserve" href="https://booking.naver.com/booking/13/bizes/893812" target="_blank" rel="noopener">
-              네이버 예약 바로가기
-              <svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                <path d="M3 13 13 3M5.5 3H13v7.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </a>
-            <div class="panel-tel">
-              <span>Telephone</span>
-              <a href="tel:0517100444">051-710-0444</a>
-            </div>
-          </aside>
         </div>
       </div>
 
       <p class="hero-side" aria-hidden="true">Busan · Gwangalli · GwangAn Stn. 34m</p>
+      <span class="hero-mark" aria-hidden="true">MCB</span>
+    </section>
 
-      <div class="hero-foot">
-        <div class="wrap">
-          <div class="hero-foot-grid">
-            <div>
-              <p class="foot-label">오시는 길</p>
-              <p class="foot-value">광안역 3번 출구 34m</p>
+    <!-- ===== 01 세 가지 — 히어로 경계를 뚫고 내려오는 진료시간 슬래브 + 계단식 매스 ===== -->
+    <section class="section section--massing" id="strengths">
+      <div class="hero-bridge">
+        <div class="bridge-slab" role="region" aria-label="진료시간">
+          <div class="bridge-main">
+            <div class="bridge-head">
+              <p class="bridge-kicker">Clinic Hours</p>
+              <h2 class="bridge-title">진료시간</h2>
+              <p class="panel-today" data-today hidden></p>
             </div>
-            <div>
-              <p class="foot-label">주차</p>
-              <p class="foot-value">남도낚시 주차장 1시간 지원</p>
+
+            <dl class="bridge-hours">
+              <div><dt>월 – 금</dt><dd>09:30 – 20:00<b>야간</b></dd></div>
+              <div><dt>토요일</dt><dd>09:30 – 14:00</dd></div>
+              <div><dt>일요일 · 공휴일</dt><dd class="is-closed">휴진</dd></div>
+            </dl>
+
+            <p class="bridge-note">
+              점심시간 12:30 – 14:00 (토요일 제외)<br />
+              임시·대체공휴일은 18:00까지 진료
+            </p>
+
+            <div class="bridge-actions">
+              <a class="panel-reserve" href="https://booking.naver.com/booking/13/bizes/893812" target="_blank" rel="noopener">
+                네이버 예약
+                <svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3 13 13 3M5.5 3H13v7.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+              <div class="panel-tel">
+                <span>Telephone</span>
+                <a href="tel:0517100444">051-710-0444</a>
+              </div>
             </div>
-            <div>
-              <p class="foot-label">진료</p>
-              <p class="foot-value">추나 · 약침 · 침 · 부항 · 첩약</p>
-            </div>
-            <div>
-              <p class="foot-label">예약</p>
-              <p class="foot-value"><a href="https://booking.naver.com/booking/13/bizes/893812" target="_blank" rel="noopener">네이버 예약</a></p>
-            </div>
+          </div>
+
+          <div class="bridge-base">
+            <p><span>오시는 길</span>광안역 3번 출구 34m</p>
+            <p><span>주차</span>남도낚시 주차장 1시간 지원</p>
+            <p><span>진료</span>추나 · 약침 · 침 · 부항 · 첩약</p>
+            <p><span>예약</span><a href="https://booking.naver.com/booking/13/bizes/893812" target="_blank" rel="noopener">네이버 예약</a></p>
           </div>
         </div>
       </div>
-    </section>
 
-    <!-- ===== 01 세 가지 ===== -->
-    <section class="section" id="strengths">
       <div class="wrap">
-        <div class="index-split">
-          <div class="index-aside">
-            <p class="sec-meta"><span class="sec-num">01</span><span>무척바른한의원</span></p>
-            <h2 class="sec-title">환자가 먼저<br />확인하는 세 가지</h2>
-            <p class="sec-desc">진료 시간, 치료의 중심, 그리고 오시는 길. 매일 반복되는 조건이라 더 분명하게 안내드립니다.</p>
-            <p class="index-aside-note">Clinic Notes</p>
-          </div>
+        <header class="massing-head">
+          <p class="sec-meta"><span class="sec-num">01</span><span>무척바른한의원</span></p>
+          <h2 class="sec-title">환자가 먼저<br />확인하는 세 가지</h2>
+          <p class="sec-desc">진료 시간, 치료의 중심, 그리고 오시는 길. 매일 반복되는 조건이라 더 분명하게 안내드립니다.</p>
+          <p class="index-aside-note">Clinic Notes</p>
+        </header>
 
-          <div class="index-rows">
-            <article class="index-row" data-rule>
-              <span class="row-line" aria-hidden="true"></span>
-              <div class="row-main" data-reveal>
-                <div class="row-head">
-                  <span class="row-num">01</span>
-                  <h3>평일 매일, 저녁 여덟 시까지</h3>
-                  <span class="row-tag">야간진료</span>
-                </div>
-                <p class="row-body">월요일부터 금요일까지 저녁 8시까지 진료합니다. 낮에 시간을 내기 어려운 분들도 퇴근길에 들러 치료받고 귀가하실 수 있습니다.</p>
-              </div>
-            </article>
+        <div class="massing">
+          <article class="mass mass--a" data-reveal>
+            <span class="mass-ghost" aria-hidden="true">01</span>
+            <div class="mass-top">
+              <span class="mass-num">01</span>
+              <span class="mass-tag">야간진료</span>
+            </div>
+            <h3 class="mass-title">평일 매일,<br />저녁 여덟 시까지</h3>
+            <p class="mass-body">월요일부터 금요일까지 저녁 8시까지 진료합니다. 낮에 시간을 내기 어려운 분들도 퇴근길에 들러 치료받고 귀가하실 수 있습니다.</p>
+          </article>
 
-            <article class="index-row" data-rule>
-              <span class="row-line" aria-hidden="true"></span>
-              <div class="row-main" data-reveal>
-                <div class="row-head">
-                  <span class="row-num">02</span>
-                  <h3>척추·관절 통증, 원인부터</h3>
-                  <span class="row-tag">추나 · 약침</span>
-                </div>
-                <p class="row-body">틀어진 척추와 골반을 바로잡는 추나, 통증 부위에 집중하는 약침. 증상을 덮기보다 원인을 함께 살펴 치료를 조합합니다.</p>
-              </div>
-            </article>
+          <article class="mass mass--b" data-reveal style="--d:120ms">
+            <span class="mass-ghost" aria-hidden="true">02</span>
+            <div class="mass-top">
+              <span class="mass-num">02</span>
+              <span class="mass-tag">추나 · 약침</span>
+            </div>
+            <h3 class="mass-title">척추·관절 통증,<br />원인부터</h3>
+            <p class="mass-body">틀어진 척추와 골반을 바로잡는 추나, 통증 부위에 집중하는 약침. 증상을 덮기보다 원인을 함께 살펴 치료를 조합합니다.</p>
+          </article>
 
-            <article class="index-row" data-rule>
-              <span class="row-line" aria-hidden="true"></span>
-              <div class="row-main" data-reveal>
-                <div class="row-head">
-                  <span class="row-num">03</span>
-                  <h3>광안역 3번 출구 바로 앞</h3>
-                  <span class="row-tag">도보 1분 · 주차</span>
-                </div>
-                <p class="row-body">2호선 광안역 3번 출구에서 34m, 올리브영 건물 2층입니다. 차로 오시면 남도낚시 주차장 1시간을 지원합니다.</p>
-              </div>
-            </article>
-          </div>
+          <article class="mass mass--c" data-reveal style="--d:200ms">
+            <span class="mass-ghost" aria-hidden="true">03</span>
+            <div class="mass-top">
+              <span class="mass-num">03</span>
+              <span class="mass-tag">도보 1분 · 주차</span>
+            </div>
+            <h3 class="mass-title">광안역 3번 출구<br />바로 앞</h3>
+            <p class="mass-body">2호선 광안역 3번 출구에서 34m, 올리브영 건물 2층입니다. 차로 오시면 남도낚시 주차장 1시간을 지원합니다.</p>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- ===== 02 대표 진료 ===== -->
+    <!-- ===== 02 대표 진료 — 아치 개구부 + 폭과 들여쓰기가 다른 에디토리얼 스프레드 ===== -->
     <section class="section section--paper" id="treatments">
       <div class="wrap">
-        <div class="sec-head" data-reveal>
+        <header class="treat-head">
           <p class="sec-meta"><span class="sec-num">02</span><span>진료</span></p>
-          <div>
-            <h2 class="sec-title">다섯 가지 치료,<br />한 사람의 상태에 맞춰</h2>
-            <p class="sec-desc">어느 하나를 앞세우지 않고, 증상과 몸 상태에 따라 조합합니다. 각 항목을 누르면 자세한 안내로 이어집니다.</p>
-          </div>
-        </div>
+          <h2 class="sec-title">다섯 가지 치료,<br />한 사람의 상태에 맞춰</h2>
+          <p class="sec-desc">어느 하나를 앞세우지 않고, 증상과 몸 상태에 따라 조합합니다. 각 항목을 누르면 자세한 안내로 이어집니다.</p>
+
+          <aside class="treat-niche" aria-hidden="true">
+            <span class="niche-light"></span>
+            <span class="niche-num">02</span>
+            <span class="niche-word">치료</span>
+            <span class="niche-label">Treatment Index</span>
+          </aside>
+        </header>
 
         <div class="treat-index">
-          <a class="treat-row" href="treatments.html#chuna">
+          <a class="treat-row treat-row--lead" href="treatments.html#chuna">
             <span class="tr-num" aria-hidden="true">01</span>
             <span class="tr-name">추나 치료<em>Chuna</em></span>
             <span class="tr-desc">틀어진 척추와 골반의 구조적 불균형을 손으로 교정합니다.</span>
@@ -393,10 +388,15 @@
       </div>
     </section>
 
-    <!-- ===== 03 치료 철학 하이라이트 (딥 다크 밴드 · 밸런스 스톤) ===== -->
+    <!-- ===== 03 치료 철학 — 왼쪽 끝까지 물린 아치 창 + 경계를 넘는 인용 ===== -->
     <section class="teaser" id="philosophy">
+      <figure class="teaser-fig reveal">
+        <img src="assets/balance-stone.jpg" width="1000" height="1250" alt="어두운 스톤 받침 위에 균형을 잡고 놓인 자연석 세 개와 부드러운 빛의 음영" loading="lazy" decoding="async" />
+        <figcaption><span>Balance</span><span>Stone · Light</span></figcaption>
+      </figure>
+
       <div class="wrap">
-        <div class="teaser-inner">
+        <div class="teaser-stage">
           <div class="teaser-copy reveal">
             <p class="teaser-label">Treatment Philosophy</p>
             <h2>통증이 가라앉는 것에서<br />끝내지 않습니다</h2>
@@ -411,11 +411,6 @@
               </svg>
             </a>
           </div>
-
-          <figure class="teaser-fig reveal" style="--d:120ms">
-            <img src="assets/balance-stone.jpg" width="1000" height="1250" alt="어두운 스톤 받침 위에 균형을 잡고 놓인 자연석 세 개와 부드러운 빛의 음영" loading="lazy" decoding="async" />
-            <figcaption><span>Balance</span><span>Stone · Light</span></figcaption>
-          </figure>
         </div>
 
         <ul class="principles-mini reveal">
@@ -427,11 +422,12 @@
       </div>
     </section>
 
-    <!-- ===== 04 오시는 길 · FAQ 바로가기 ===== -->
-    <section class="section section--tight" id="visit">
+    <!-- ===== 04 오시는 길 · FAQ — 1 : 0.8 비대칭 + 겹쳐 내려앉은 카드 ===== -->
+    <section class="section section--tight section--visit" id="visit">
       <div class="wrap">
-        <div class="shortcuts">
-          <div class="shortcut reveal">
+        <div class="visit-stage">
+          <div class="shortcut shortcut--place reveal">
+            <span class="place-ghost" aria-hidden="true">34m</span>
             <p class="shortcut-label">Location</p>
             <h3>오시는 길</h3>
             <p class="shortcut-addr">
@@ -447,7 +443,7 @@
             </a>
           </div>
 
-          <div class="shortcut reveal">
+          <div class="shortcut shortcut--faq reveal" style="--d:120ms">
             <p class="shortcut-label">FAQ</p>
             <h3>자주 묻는 질문</h3>
             <ul class="faq-mini">
@@ -472,9 +468,10 @@
 
   <!-- ===== 푸터 ===== -->
   <footer class="footer">
+    <span class="footer-mark" aria-hidden="true">MCB</span>
     <div class="wrap">
       <div class="footer-grid">
-        <div>
+        <div class="footer-col footer-col--brand">
           <p class="footer-brand">무척바른한의원</p>
           <div class="footer-block">
             <div>대표원장 김현용 · 한의사</div>
@@ -484,7 +481,7 @@
           </div>
         </div>
 
-        <div>
+        <div class="footer-col">
           <p class="footer-label">Menu</p>
           <div class="footer-links">
             <a href="index.html">홈</a>
@@ -495,7 +492,7 @@
           </div>
         </div>
 
-        <div>
+        <div class="footer-col">
           <p class="footer-label">Hours</p>
           <div class="footer-hours">
             <div><span>월 – 금</span><strong>09:30 – 20:00</strong></div>
@@ -504,7 +501,7 @@
           </div>
         </div>
 
-        <div>
+        <div class="footer-col">
           <p class="footer-label">Contact</p>
           <div class="footer-links">
             <a href="tel:0517100444">051-710-0444</a>
