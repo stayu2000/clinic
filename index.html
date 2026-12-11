@@ -9,7 +9,7 @@
        무척바른한의원 — 메인 페이지
        정보 기준: 2026-12-11 (노션 운영 위키, 네이버 플레이스, 카카오맵, 한방병원 의료진 소개)
        예약 링크: 네이버 예약 (bizes/893812) — 2026-12-11 실제 접속 확인
-       구조: 2026-12-11 건축적 비대칭 레이아웃 (엣지 블리드 · 계단식 매스 · 아치 개구부 · 겹침)
+       구조: 2026-12-11 컴팩트 정돈 — 엣지 블리드 히어로 + 한 줄 세 블록 + 두 칸 진료 인덱스 + 정렬된 4원칙
        ===================================================================== -->
 
   <!-- ===== SEO 기본 태그 ===== -->
@@ -187,7 +187,7 @@
     <!-- ===== 히어로 — 어둠의 매스와 빛의 벽이 58%에서 만나고, 타이포가 그 경계를 가로지른다 ===== -->
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-wall" aria-hidden="true">
-        <img src="assets/hero-mood.jpg" width="1672" height="941" alt="" fetchpriority="high" decoding="async" />
+        <img src="assets/hero-mood.jpg" width="1600" height="900" alt="" fetchpriority="high" decoding="async" />
       </div>
       <span class="hero-edge" aria-hidden="true"></span>
 
@@ -228,7 +228,6 @@
       </div>
 
       <p class="hero-side" aria-hidden="true">Busan · Gwangalli · GwangAn Stn. 34m</p>
-      <span class="hero-mark" aria-hidden="true">MCB</span>
     </section>
 
     <!-- ===== 01 세 가지 — 히어로 경계를 뚫고 내려오는 진료시간 슬래브 + 계단식 매스 ===== -->
@@ -278,125 +277,133 @@
 
       <div class="wrap">
         <header class="massing-head">
-          <p class="sec-meta"><span class="sec-num">01</span><span>무척바른한의원</span></p>
-          <h2 class="sec-title">환자가 먼저<br />확인하는 세 가지</h2>
+          <div class="massing-head-main">
+            <p class="sec-meta"><span class="sec-num">01</span><span>무척바른한의원</span></p>
+            <h2 class="sec-title">환자가 먼저 확인하는<br />세 가지</h2>
+          </div>
           <p class="sec-desc">진료 시간, 치료의 중심, 그리고 오시는 길. 매일 반복되는 조건이라 더 분명하게 안내드립니다.</p>
-          <p class="index-aside-note">Clinic Notes</p>
         </header>
 
         <div class="massing">
           <article class="mass mass--a" data-reveal>
-            <span class="mass-ghost" aria-hidden="true">01</span>
             <div class="mass-top">
               <span class="mass-num">01</span>
               <span class="mass-tag">야간진료</span>
             </div>
-            <h3 class="mass-title">평일 매일,<br />저녁 여덟 시까지</h3>
+            <h3 class="mass-title">평일 매일, 저녁 여덟 시까지</h3>
             <p class="mass-body">월요일부터 금요일까지 저녁 8시까지 진료합니다. 낮에 시간을 내기 어려운 분들도 퇴근길에 들러 치료받고 귀가하실 수 있습니다.</p>
           </article>
 
           <article class="mass mass--b" data-reveal style="--d:120ms">
-            <span class="mass-ghost" aria-hidden="true">02</span>
             <div class="mass-top">
               <span class="mass-num">02</span>
               <span class="mass-tag">추나 · 약침</span>
             </div>
-            <h3 class="mass-title">척추·관절 통증,<br />원인부터</h3>
+            <h3 class="mass-title">척추·관절 통증, 원인부터</h3>
             <p class="mass-body">틀어진 척추와 골반을 바로잡는 추나, 통증 부위에 집중하는 약침. 증상을 덮기보다 원인을 함께 살펴 치료를 조합합니다.</p>
           </article>
 
           <article class="mass mass--c" data-reveal style="--d:200ms">
-            <span class="mass-ghost" aria-hidden="true">03</span>
             <div class="mass-top">
               <span class="mass-num">03</span>
               <span class="mass-tag">도보 1분 · 주차</span>
             </div>
-            <h3 class="mass-title">광안역 3번 출구<br />바로 앞</h3>
+            <h3 class="mass-title">광안역 3번 출구 바로 앞</h3>
             <p class="mass-body">2호선 광안역 3번 출구에서 34m, 올리브영 건물 2층입니다. 차로 오시면 남도낚시 주차장 1시간을 지원합니다.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ===== 02 대표 진료 — 아치 개구부 + 폭과 들여쓰기가 다른 에디토리얼 스프레드 ===== -->
+    <!-- ===== 02 대표 진료 — 01 추나·약침을 앞세운 2단 컴팩트 인덱스 ===== -->
     <section class="section section--paper" id="treatments">
       <div class="wrap">
         <header class="treat-head">
-          <p class="sec-meta"><span class="sec-num">02</span><span>진료</span></p>
-          <h2 class="sec-title">다섯 가지 치료,<br />한 사람의 상태에 맞춰</h2>
+          <div class="treat-head-main">
+            <p class="sec-meta"><span class="sec-num">02</span><span>진료</span></p>
+            <h2 class="sec-title">다섯 가지 치료,<br />한 사람의 상태에 맞춰</h2>
+          </div>
           <p class="sec-desc">어느 하나를 앞세우지 않고, 증상과 몸 상태에 따라 조합합니다. 각 항목을 누르면 자세한 안내로 이어집니다.</p>
-
-          <aside class="treat-niche" aria-hidden="true">
-            <span class="niche-light"></span>
-            <span class="niche-num">02</span>
-            <span class="niche-word">치료</span>
-            <span class="niche-label">Treatment Index</span>
-          </aside>
         </header>
 
         <div class="treat-index">
-          <a class="treat-row treat-row--lead" href="treatments.html#chuna">
-            <span class="tr-num" aria-hidden="true">01</span>
-            <span class="tr-name">추나 치료<em>Chuna</em></span>
-            <span class="tr-desc">틀어진 척추와 골반의 구조적 불균형을 손으로 교정합니다.</span>
-            <span class="tr-tag">건강보험 적용</span>
-            <span class="tr-arrow" aria-hidden="true">
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </span>
-          </a>
+          <div class="treat-lead">
+            <a class="treat-row treat-row--lead" href="treatments.html#chuna">
+              <span class="tr-num" aria-hidden="true">01</span>
+              <span class="tr-name">추나 치료<em>Chuna</em></span>
+              <span class="tr-desc">틀어진 척추와 골반의 구조적 불균형을 손으로 교정합니다.</span>
+              <span class="tr-tag">건강보험 적용</span>
+              <span class="tr-arrow" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </a>
 
-          <a class="treat-row" href="treatments.html#yakchim">
-            <span class="tr-num" aria-hidden="true">02</span>
-            <span class="tr-name">약침 · 봉침<em>Pharmacopuncture</em></span>
-            <span class="tr-desc">한약 추출물과 봉침을 경혈에 적용해 통증·염증 부위를 집중 관리합니다.</span>
-            <span class="tr-tag">비급여</span>
-            <span class="tr-arrow" aria-hidden="true">
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </span>
-          </a>
+            <a class="treat-row treat-row--sub" href="treatments.html#yakchim">
+              <span class="tr-num" aria-hidden="true">02</span>
+              <span class="tr-name">약침 · 봉침<em>Pharmacopuncture</em></span>
+              <span class="tr-desc">한약 추출물과 봉침을 경혈에 적용해 통증·염증 부위를 집중 관리합니다.</span>
+              <span class="tr-tag">비급여</span>
+              <span class="tr-arrow" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </a>
+          </div>
 
-          <a class="treat-row" href="treatments.html#chim">
-            <span class="tr-num" aria-hidden="true">03</span>
-            <span class="tr-name">침 치료<em>Acupuncture</em></span>
-            <span class="tr-desc">경혈을 자극해 혈류와 통증 신호를 조절합니다. 급성부터 만성 통증까지.</span>
-            <span class="tr-tag">건강보험 적용</span>
-            <span class="tr-arrow" aria-hidden="true">
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </span>
-          </a>
+          <div class="treat-list">
+            <a class="treat-line" href="treatments.html#chim">
+              <span class="tl-num" aria-hidden="true">03</span>
+              <span class="tl-body">
+                <span class="tl-name">침 치료</span>
+                <span class="tl-desc">경혈을 자극해 혈류와 통증 신호를 조절합니다. 급성부터 만성 통증까지.</span>
+              </span>
+              <span class="tl-tag">건강보험</span>
+              <span class="tl-arrow" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </a>
 
-          <a class="treat-row" href="treatments.html#buhang">
-            <span class="tr-num" aria-hidden="true">04</span>
-            <span class="tr-name">부항<em>Cupping</em></span>
-            <span class="tr-desc">뭉친 근육과 어혈을 풀어 순환을 돕습니다. 목·어깨·허리의 만성 긴장에.</span>
-            <span class="tr-tag">건강보험 적용</span>
-            <span class="tr-arrow" aria-hidden="true">
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </span>
-          </a>
+            <a class="treat-line" href="treatments.html#buhang">
+              <span class="tl-num" aria-hidden="true">04</span>
+              <span class="tl-body">
+                <span class="tl-name">부항</span>
+                <span class="tl-desc">뭉친 근육과 어혈을 풀어 순환을 돕습니다. 목·어깨·허리의 만성 긴장에.</span>
+              </span>
+              <span class="tl-tag">건강보험</span>
+              <span class="tl-arrow" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </a>
 
-          <a class="treat-row" href="treatments.html#cheobyak">
-            <span class="tr-num" aria-hidden="true">05</span>
-            <span class="tr-name">맞춤 첩약<em>Herbal Formula</em></span>
-            <span class="tr-desc">체질과 증상에 맞춰 처방합니다. 회복력과 만성적인 불편감을 함께 살핍니다.</span>
-            <span class="tr-tag">첩약 시범사업</span>
-            <span class="tr-arrow" aria-hidden="true">
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </span>
-          </a>
+            <a class="treat-line" href="treatments.html#cheobyak">
+              <span class="tl-num" aria-hidden="true">05</span>
+              <span class="tl-body">
+                <span class="tl-name">맞춤 첩약</span>
+                <span class="tl-desc">체질과 증상에 맞춰 처방합니다. 회복력과 만성적인 불편감을 함께 살핍니다.</span>
+              </span>
+              <span class="tl-tag">첩약 시범사업</span>
+              <span class="tl-arrow" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </a>
+
+            <a class="treat-more" href="treatments.html">
+              진료 안내 전체 보기
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- ===== 03 치료 철학 — 왼쪽 끝까지 물린 아치 창 + 경계를 넘는 인용 ===== -->
+    <!-- ===== 03 치료 철학 — 약재 무드컷 + 깨끗한 정렬의 4원칙 ===== -->
     <section class="teaser" id="philosophy">
-      <figure class="teaser-fig reveal">
-        <img src="assets/balance-stone.jpg" width="1000" height="1250" alt="어두운 스톤 받침 위에 균형을 잡고 놓인 자연석 세 개와 부드러운 빛의 음영" loading="lazy" decoding="async" />
-        <figcaption><span>Balance</span><span>Stone · Light</span></figcaption>
-      </figure>
-
       <div class="wrap">
-        <div class="teaser-stage">
+        <div class="teaser-grid">
+          <figure class="teaser-fig reveal">
+            <img src="assets/herb-medicine.jpg" width="1000" height="1250" alt="백자 그릇에 담아 정갈하게 놓인 한약재와 약탕" loading="lazy" decoding="async" />
+            <figcaption><span>Herbal Medicine</span><span>약재 · 첩약</span></figcaption>
+          </figure>
+
           <div class="teaser-copy reveal">
             <p class="teaser-label">Treatment Philosophy</p>
             <h2>통증이 가라앉는 것에서<br />끝내지 않습니다</h2>
@@ -422,12 +429,11 @@
       </div>
     </section>
 
-    <!-- ===== 04 오시는 길 · FAQ — 1 : 0.8 비대칭 + 겹쳐 내려앉은 카드 ===== -->
+    <!-- ===== 04 오시는 길 · FAQ — 같은 정렬선 위의 1 : 1 두 칸 ===== -->
     <section class="section section--tight section--visit" id="visit">
       <div class="wrap">
         <div class="visit-stage">
           <div class="shortcut shortcut--place reveal">
-            <span class="place-ghost" aria-hidden="true">34m</span>
             <p class="shortcut-label">Location</p>
             <h3>오시는 길</h3>
             <p class="shortcut-addr">
@@ -454,7 +460,7 @@
               <li><a href="location.html#faq-6">예약 없이 방문해도 되나요?
                 <svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
             </ul>
-            <a class="btn-solid" href="https://booking.naver.com/booking/13/bizes/893812" target="_blank" rel="noopener" style="margin-top:26px;">
+            <a class="btn-solid" href="https://booking.naver.com/booking/13/bizes/893812" target="_blank" rel="noopener" style="margin-top:22px;">
               네이버 예약
               <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
                 <path d="M3 13 13 3M5.5 3H13v7.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -468,7 +474,6 @@
 
   <!-- ===== 푸터 ===== -->
   <footer class="footer">
-    <span class="footer-mark" aria-hidden="true">MCB</span>
     <div class="wrap">
       <div class="footer-grid">
         <div class="footer-col footer-col--brand">
