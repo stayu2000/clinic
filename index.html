@@ -125,8 +125,9 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&amp;family=Noto+Serif+KR:wght@200;300;400;500&amp;display=swap" />
 
-  <meta name="theme-color" content="#F8F6F2" />
+  <meta name="theme-color" content="#141311" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preload" as="image" href="assets/hero-mood.jpg" fetchpriority="high" />
   <link rel="stylesheet" href="style.css" />
 </head>
 
@@ -184,6 +185,9 @@
 
     <!-- ===== 히어로 ===== -->
     <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img src="assets/hero-mood.jpg" width="1672" height="941" alt="" fetchpriority="high" decoding="async" />
+      </div>
       <span class="hero-rule" aria-hidden="true"></span>
 
       <div class="wrap">
@@ -389,11 +393,11 @@
       </div>
     </section>
 
-    <!-- ===== 03 치료 철학 티저 ===== -->
-    <section class="section teaser" id="philosophy">
+    <!-- ===== 03 치료 철학 하이라이트 (딥 다크 밴드 · 밸런스 스톤) ===== -->
+    <section class="teaser" id="philosophy">
       <div class="wrap">
         <div class="teaser-inner">
-          <div class="reveal">
+          <div class="teaser-copy reveal">
             <p class="teaser-label">Treatment Philosophy</p>
             <h2>통증이 가라앉는 것에서<br />끝내지 않습니다</h2>
             <p>
@@ -408,13 +412,18 @@
             </a>
           </div>
 
-          <ul class="principles-mini reveal">
-            <li><span>01</span>평가가 먼저입니다 <em>원인과 상태 확인</em></li>
-            <li><span>02</span>필요한 만큼, 반응을 보며 <em>강도 조절</em></li>
-            <li><span>03</span>설명하고, 다음 계획까지 <em>치료 계획 안내</em></li>
-            <li><span>04</span>재발을 줄이고, 일상이 나아지도록 <em>생활 관리</em></li>
-          </ul>
+          <figure class="teaser-fig reveal" style="--d:120ms">
+            <img src="assets/balance-stone.jpg" width="1000" height="1250" alt="어두운 스톤 받침 위에 균형을 잡고 놓인 자연석 세 개와 부드러운 빛의 음영" loading="lazy" decoding="async" />
+            <figcaption><span>Balance</span><span>Stone · Light</span></figcaption>
+          </figure>
         </div>
+
+        <ul class="principles-mini reveal">
+          <li><span>01</span>평가가 먼저입니다 <em>원인과 상태 확인</em></li>
+          <li><span>02</span>필요한 만큼, 반응을 보며 <em>강도 조절</em></li>
+          <li><span>03</span>설명하고, 다음 계획까지 <em>치료 계획 안내</em></li>
+          <li><span>04</span>재발을 줄이고, 일상이 나아지도록 <em>생활 관리</em></li>
+        </ul>
       </div>
     </section>
 
