@@ -445,7 +445,7 @@ body.menu-open { overflow: hidden; }
   max-width: 33em;
   font-size: clamp(.94rem, 1.02vw, .99rem);
   line-height: 1.96;
-  color: var(--cream-2);
+  color: rgba(246, 242, 234, .8);
 }
 .hero-actions {
   margin-top: clamp(28px, 3.2vw, 40px);
@@ -455,7 +455,7 @@ body.menu-open { overflow: hidden; }
 .hero-note {
   margin-top: 22px;
   font-size: .76rem; letter-spacing: .02em;
-  color: var(--cream-3);
+  color: rgba(246, 242, 234, .56);
 }
 
 /* 히어로 안의 버튼 — 다크 위에서 빛을 받는 샴페인 */
