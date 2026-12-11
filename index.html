@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>document.documentElement.classList.add('js');</script>
+
+  <!-- =====================================================================
+       무척바른한의원 — 메인 페이지
+       정보 기준: 2026-12-11 (노션 운영 위키, 네이버 플레이스, 카카오맵, 한방병원 의료진 소개)
+       예약 링크: 네이버 예약 (bizes/893812) — 2026-12-11 실제 접속 확인
+       ===================================================================== -->
+
+  <!-- ===== SEO 기본 태그 ===== -->
+  <title>무척바른한의원 | 부산 광안역 추나·야간진료 한의원</title>
+  <meta name="description" content="부산 수영구 광안역 3번 출구 34m, 무척바른한의원입니다. 평일 밤 8시까지 야간진료, 척추·관절 추나와 약침으로 통증의 원인부터 살피는 한방 진료. 네이버 예약과 전화 051-710-0444로 예약하세요." />
+  <meta name="keywords" content="무척바른한의원, 부산 한의원, 광안역 한의원, 수영구 한의원, 광안동 한의원, 야간진료 한의원, 추나치료, 약침, 봉침, 부항, 첩약, 허리디스크, 목디스크, 교통사고 한의원" />
+  <meta name="author" content="김현용" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <!-- TODO: spinekneebs.com 연결 시 canonical·og:url·og:image·JSON-LD(url·@id·image)의 https://stayu2000.github.io/clinic/ 를 https://spinekneebs.com/ 로 교체 -->
+  <link rel="canonical" href="https://stayu2000.github.io/clinic/" />
+
+  <!-- ===== Open Graph ===== -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="무척바른한의원 | 부산 광안역 추나·야간진료" />
+  <meta property="og:description" content="광안역 3번 출구 34m. 평일 밤 8시까지 야간진료, 추나·약침·침·부항·맞춤 첩약으로 통증의 원인부터 살피는 한방 진료입니다." />
+  <meta property="og:url" content="https://stayu2000.github.io/clinic/" />
+  <meta property="og:site_name" content="무척바른한의원" />
+  <!-- TODO: 대표 이미지(og-image.jpg) 업로드 후 경로 확정 -->
+  <meta property="og:image" content="https://stayu2000.github.io/clinic/og-image.jpg" />
+  <meta property="og:locale" content="ko_KR" />
+
+  <!-- ===== Twitter Card ===== -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="무척바른한의원 | 부산 광안역 추나·야간진료" />
+  <meta name="twitter:description" content="평일 밤 8시까지 야간진료. 광안역 3번 출구 34m, 추나·약침·침·부항·맞춤 첩약." />
+
+  <!-- ===== GEO / AI 에이전트 최적화 ===== -->
+  <meta name="geo.region" content="KR-26" />
+  <meta name="geo.placename" content="부산광역시 수영구 광안동" />
+  <meta name="geo.position" content="35.157770;129.113400" />
+  <meta name="ICBM" content="35.157770, 129.113400" />
+
+  <!-- ===== Schema.org 구조화 데이터 (MedicalBusiness / Person / WebSite) ===== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["MedicalBusiness", "LocalBusiness"],
+        "@id": "https://stayu2000.github.io/clinic/#business",
+        "name": "무척바른한의원",
+        "alternateName": ["무척바른한의원 광안역점", "Mucheokbareun Korean Medicine Clinic"],
+        "description": "부산광역시 수영구 광안동, 광안역 3번 출구 앞에 있는 한의원입니다. 평일 밤 8시까지 야간진료하며, 추나·약침·봉침·침·부항과 맞춤 첩약으로 척추·관절 통증과 교통사고 후유증을 진료합니다. 통증이 생긴 부위와 원인을 먼저 평가하고, 치료는 목적과 반응에 맞춰 조절하며, 설명과 다음 계획까지 함께 안내합니다.",
+        "url": "https://stayu2000.github.io/clinic/",
+        "telephone": "+82-51-710-0444",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "수영로 584, 2층·지하1층",
+          "addressLocality": "부산광역시 수영구",
+          "addressRegion": "부산광역시",
+          "postalCode": "48297",
+          "addressCountry": "KR"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "35.157770",
+          "longitude": "129.113400"
+        },
+        "openingHoursSpecification": [
+          {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:30", "closes": "20:00"},
+          {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:30", "closes": "14:00"}
+        ],
+        "medicalSpecialty": ["한방내과", "한방재활의학과", "침구과", "사상체질과"],
+        "currenciesAccepted": "KRW",
+        "paymentAccepted": "현금, 카드, 건강보험, 자동차보험",
+        "isAcceptingNewPatients": true,
+        "image": "https://stayu2000.github.io/clinic/og-image.jpg",
+        "hasMap": "https://map.naver.com/p/search/%EB%AC%B4%EC%B2%99%EB%B0%94%EB%A5%B8%ED%95%9C%EC%9D%98%EC%9B%90/place/1190663886",
+        "sameAs": [
+          "https://map.naver.com/p/search/%EB%AC%B4%EC%B2%99%EB%B0%94%EB%A5%B8%ED%95%9C%EC%9D%98%EC%9B%90/place/1190663886",
+          "http://place.map.kakao.com/1446889758",
+          "https://blog.naver.com/spinekneebs",
+          "https://pf.kakao.com/_sYXxkxj"
+        ],
+        "potentialAction": {
+          "@type": "ReserveAction",
+          "name": "진료 예약",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://booking.naver.com/booking/13/bizes/893812",
+            "inLanguage": "ko",
+            "actionPlatform": ["http://schema.org/DesktopWebPlatform", "http://schema.org/MobileWebPlatform"]
+          },
+          "result": {"@type": "Reservation", "name": "네이버 예약"}
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://stayu2000.github.io/clinic/#doctor",
+        "name": "김현용",
+        "jobTitle": "한의사 대표원장",
+        "worksFor": {"@id": "https://stayu2000.github.io/clinic/#business"},
+        "description": "상지대학교 한의학과를 졸업하고 경희대학교 한의과대학원에서 약리학 석사를 마쳤습니다. 척추·관절 통증과 교통사고 후유증을 추나·약침·침·맞춤 첩약으로 진료합니다.",
+        "url": "https://stayu2000.github.io/clinic/about.html"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://stayu2000.github.io/clinic/#website",
+        "url": "https://stayu2000.github.io/clinic/",
+        "name": "무척바른한의원",
+        "inLanguage": "ko-KR",
+        "publisher": {"@id": "https://stayu2000.github.io/clinic/#business"}
+      }
+    ]
+  }
+  </script>
+
+  <!-- ===== 웹폰트 ===== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&amp;family=Noto+Serif+KR:wght@200;300;400;500&amp;display=swap" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">본문으로 바로가기</a>
+
+  <!-- ===== 헤더 ===== -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="무척바른한의원 홈으로">
+        <span class="brand-text">무척바른한의원</span>
+        <span class="brand-sub">Mucheokbareun Clinic</span>
+      </a>
+
+      <nav class="nav" aria-label="주요 메뉴">
+        <a href="treatments.html">진료 안내</a>
+        <a href="about.html">원장·치료 철학</a>
+        <a href="location.html">오시는 길</a>
+        <a href="location.html#faq">자주 묻는 질문</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn-reserve" href="https://booking.naver.com/booking/13/bizes/893812" target="_blank" rel="noopener">
+          네이버 예약
+          <svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M3 13 13 3M5.5 3H13v7.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <a class="header-tel" href="tel:0517100444">전화 051-710-0444</a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-controls="mobileNav" aria-expanded="false" aria-label="메뉴 열기">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" id="mobileNav" aria-label="모바일 메뉴">
+    <div>
+      <a class="m-link" href="index.html">홈 <i>Home</i></a>
+      <a class="m-link" href="treatments.html">진료 안내 <i>01</i></a>
+      <a class="m-link" href="about.html">원장·치료 철학 <i>02</i></a>
+      <a class="m-link" href="location.html">오시는 길 <i>03</i></a>
+      <a class="m-link" href="location.html#faq">자주 묻는 질문 <i>04</i></a>
+      <a class="m-reserve" href="https://booking.naver.com/booking/13/bizes/893812" target="_blank" rel="noopener">네이버 예약</a>
+    </div>
+    <div class="m-foot">
+      <span>전화 예약</span>
+      <strong><a href="tel:0517100444">051-710-0444</a></strong>
+      <span>부산광역시 수영구 수영로 584, 2층·지하1층</span>
+      <span>평일 09:30 – 20:00 · 토요일 09:30 – 14:00</span>
+    </div>
+  </nav>
+
+  <main id="main">
+
+    <!-- ===== 히어로 ===== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow">평일 야간진료 · 광안역 3번 출구 34m</p>
+            <h1 id="hero-title">
+              퇴근이 늦어도,<br />
+              <em>진료는 여덟 시까지</em>
+            </h1>
+            <p class="hero-lede">
+              허리와 목, 어깨와 무릎의 통증. 아픈 곳만 잠시 덮기보다 왜 아팠는지부터 살피는
+              한방 진료를 합니다. 추나·약침·침·부항과 맞춤 첩약으로, 평일에는 밤 8시까지
+              광안역 3번 출구 앞에서 진료합니다.
+            </p>
+            <div class="hero-actions">
+              <a class="btn-solid" href="https://booking.naver.com/booking/13/bizes/893812" target="_blank" rel="noopener">
+                네이버 예약하기
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3 13 13 3M5.5 3H13v7.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+              <a class="btn-line" href="tel:0517100444">
+                전화 예약 051-710-0444
+                <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+            <p class="hero-note">김현용 대표원장 직접 진료 · 주차 1시간 지원</p>
+          </div>
+
+          <aside class="hero-panel" aria-label="진료시간 안내">
+            <div class="panel-head">
+              <h2>진료시간</h2>
+              <span>Clinic Hours</span>
+            </div>
+            <dl class="panel-rows">
+              <div><dt>월 – 금</dt><dd>09:30 – 20:00<b>야간</b></dd></div>
+              <div><dt>토요일</dt><dd>09:30 – 14:00</dd></div>
+              <div><dt>일요일 · 공휴일</dt><dd class="is-closed">휴진</dd></div>
+            </dl>
+            <p class="panel-note">
+              점심시간 12:30 – 14:00 (토요일 제외)<br />
+              임시·대체공휴일은 18:00까지 진료
+            </p>
+            <a class="panel-reserve" href="https://booking.naver.com/booking/13/bizes/893812" target="_blank" rel="noopener">
+              네이버 예약 바로가기
+              <svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 13 13 3M5.5 3H13v7.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <div class="panel-tel">
+              <span>Telephone</span>
+              <a href="tel:0517100444">051-710-0444</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <div class="hero-foot">
+        <div class="wrap">
+          <div class="hero-foot-grid">
+            <div>
+              <p class="foot-label">오시는 길</p>
+              <p class="foot-value">광안역 3번 출구 34m</p>
+            </div>
+            <div>
+              <p class="foot-label">주차</p>
+              <p class="foot-value">남도낚시 주차장 1시간 지원</p>
+            </div>
+            <div>
+              <p class="foot-label">진료</p>
+              <p class="foot-value">추나 · 약침 · 침 · 부항 · 첩약</p>
+            </div>
+            <div>
+              <p class="foot-label">예약</p>
+              <p class="foot-value"><a href="https://booking.naver.com/booking/13/bizes/893812" target="_blank" rel="noopener">네이버 예약</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 01 세 가지 ===== -->
+    <section class="section" id="strengths">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="sec-meta"><span class="sec-num">01</span><span>무척바른한의원</span></p>
+          <div>
+            <h2 class="sec-title">환자가 먼저 확인하는 세 가지</h2>
+            <p class="sec-desc">진료 시간, 치료의 중심, 그리고 오시는 길. 매일 반복되는 조건이라 더 분명하게 안내드립니다.</p>
+          </div>
+        </div>
+
+        <div class="strengths">
+          <article class="strength reveal">
+            <p class="num">01</p>
+            <h3>평일 매일, 저녁 여덟 시까지</h3>
+            <p>월요일부터 금요일까지 저녁 8시까지 진료합니다. 낮에 시간을 내기 어려운 분들도 퇴근길에 들러 치료받고 귀가하실 수 있습니다.</p>
+            <span class="s-tag">야간진료</span>
+          </article>
+          <article class="strength reveal">
+            <p class="num">02</p>
+            <h3>척추·관절 통증, 원인부터</h3>
+            <p>틀어진 척추와 골반을 바로잡는 추나, 통증 부위에 집중하는 약침. 증상을 덮기보다 원인을 함께 살펴 치료를 조합합니다.</p>
+            <span class="s-tag">추나 · 약침</span>
+          </article>
+          <article class="strength reveal">
+            <p class="num">03</p>
+            <h3>광안역 3번 출구 바로 앞</h3>
+            <p>2호선 광안역 3번 출구에서 34m, 올리브영 건물 2층입니다. 차로 오시면 남도낚시 주차장 1시간을 지원합니다.</p>
+            <span class="s-tag">도보 1분 · 주차</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 02 대표 진료 ===== -->
+    <section class="section section--paper" id="treatments">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="sec-meta"><span class="sec-num">02</span><span>진료</span></p>
+          <div>
+            <h2 class="sec-title">다섯 가지 치료,<br />한 사람의 상태에 맞춰</h2>
+            <p class="sec-desc">어느 하나를 앞세우지 않고, 증상과 몸 상태에 따라 조합합니다. 카드를 누르면 자세한 안내로 이어집니다.</p>
+          </div>
+        </div>
+
+        <div class="treat-cards">
+          <a class="treat-card reveal" href="treatments.html#chuna">
+            <p class="t-num">01</p>
+            <h3>추나 치료</h3>
+            <p>틀어진 척추와 골반의 구조적 불균형을 손으로 교정합니다.</p>
+            <span class="t-foot">건강보험 적용
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </a>
+          <a class="treat-card reveal" href="treatments.html#yakchim">
+            <p class="t-num">02</p>
+            <h3>약침 · 봉침</h3>
+            <p>한약 추출물과 봉침을 경혈에 적용해 통증·염증 부위를 집중 관리합니다.</p>
+            <span class="t-foot">비급여
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </a>
+          <a class="treat-card reveal" href="treatments.html#chim">
+            <p class="t-num">03</p>
+            <h3>침 치료</h3>
+            <p>경혈을 자극해 혈류와 통증 신호를 조절합니다. 급성부터 만성 통증까지.</p>
+            <span class="t-foot">건강보험 적용
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </a>
+          <a class="treat-card reveal" href="treatments.html#buhang">
+            <p class="t-num">04</p>
+            <h3>부항</h3>
+            <p>뭉친 근육과 어혈을 풀어 순환을 돕습니다. 목·어깨·허리의 만성 긴장에.</p>
+            <span class="t-foot">건강보험 적용
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </a>
+          <a class="treat-card reveal" href="treatments.html#cheobyak">
+            <p class="t-num">05</p>
+            <h3>맞춤 첩약</h3>
+            <p>체질과 증상에 맞춰 처방합니다. 회복력과 만성적인 불편감을 함께 살핍니다.</p>
+            <span class="t-foot">첩약 시범사업
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 03 치료 철학 티저 ===== -->
+    <section class="section teaser" id="philosophy">
+      <div class="wrap">
+        <div class="teaser-inner">
+          <div class="reveal">
+            <p class="teaser-label">Treatment Philosophy</p>
+            <h2>통증이 가라앉는 것에서<br />끝내지 않습니다</h2>
+            <p>
+              왜 아팠는지 원인을 짚고, 같은 일이 반복되지 않도록 생활의 움직임까지 함께 살핍니다.
+              치료의 강도도 목적과 반응에 맞춰 조절합니다.
+            </p>
+            <a class="btn-line" href="about.html">
+              원장과 치료 철학 보기
+              <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+
+          <ul class="principles-mini reveal">
+            <li><span>01</span>평가가 먼저입니다 <em>원인과 상태 확인</em></li>
+            <li><span>02</span>필요한 만큼, 반응을 보며 <em>강도 조절</em></li>
+            <li><span>03</span>설명하고, 다음 계획까지 <em>치료 계획 안내</em></li>
+            <li><span>04</span>재발을 줄이고, 일상이 나아지도록 <em>생활 관리</em></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 04 오시는 길 · FAQ 바로가기 ===== -->
+    <section class="section section--tight" id="visit">
+      <div class="wrap">
+        <div class="shortcuts">
+          <div class="shortcut reveal">
+            <p class="shortcut-label">Location</p>
+            <h3>오시는 길</h3>
+            <p class="shortcut-addr">
+              <b>부산광역시 수영구 수영로 584</b>, 2층·지하1층<br />
+              광안역 3번 출구에서 34m · 올리브영 건물 2층<br />
+              주차는 남도낚시 주차장 1시간 지원
+            </p>
+            <a class="link-arrow" href="location.html">
+              진료시간·주차·지도 보기
+              <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 13 13 3M5.5 3H13v7.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+
+          <div class="shortcut reveal">
+            <p class="shortcut-label">FAQ</p>
+            <h3>자주 묻는 질문</h3>
+            <ul class="faq-mini">
+              <li><a href="location.html#faq-1">한의원에서 어떤 치료를 받을 수 있나요?
+                <svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+              <li><a href="location.html#faq-2">건강보험이 적용되나요?
+                <svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+              <li><a href="location.html#faq-6">예약 없이 방문해도 되나요?
+                <svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+            </ul>
+            <a class="btn-solid" href="https://booking.naver.com/booking/13/bizes/893812" target="_blank" rel="noopener" style="margin-top:26px;">
+              네이버 예약
+              <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 13 13 3M5.5 3H13v7.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== 푸터 ===== -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">무척바른한의원</p>
+          <div class="footer-block">
+            <div>대표원장 김현용 · 한의사</div>
+            <!-- TODO: 한의사 면허번호, 사업자등록번호는 확인 후 기입 -->
+            <div>부산광역시 수영구 수영로 584, 2층·지하1층 (광안동)</div>
+            <div>TEL 051-710-0444</div>
+          </div>
+        </div>
+
+        <div>
+          <p class="footer-label">Menu</p>
+          <div class="footer-links">
+            <a href="index.html">홈</a>
+            <a href="treatments.html">진료 안내</a>
+            <a href="about.html">원장·치료 철학</a>
+            <a href="location.html">오시는 길</a>
+            <a href="location.html#faq">자주 묻는 질문</a>
+          </div>
+        </div>
+
+        <div>
+          <p class="footer-label">Hours</p>
+          <div class="footer-hours">
+            <div><span>월 – 금</span><strong>09:30 – 20:00</strong></div>
+            <div><span>토요일</span><strong>09:30 – 14:00</strong></div>
+            <div><span>일·공휴일</span><strong>휴진</strong></div>
+          </div>
+        </div>
+
+        <div>
+          <p class="footer-label">Contact</p>
+          <div class="footer-links">
+            <a href="tel:0517100444">051-710-0444</a>
+            <a href="https://booking.naver.com/booking/13/bizes/893812" target="_blank" rel="noopener">네이버 예약</a>
+            <a href="https://blog.naver.com/spinekneebs" target="_blank" rel="noopener">네이버 블로그</a>
+            <a href="https://pf.kakao.com/_sYXxkxj" target="_blank" rel="noopener">카카오톡 채널</a>
+            <!-- TODO: 버스 노선·정류장 정보는 확인 후 기입 -->
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 무척바른한의원. All rights reserved.</p>
+        <p>본 사이트의 의료 정보는 참고용이며, 정확한 진단과 치료는 의료인과 상담하세요.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
