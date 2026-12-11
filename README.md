@@ -40,7 +40,8 @@ canonical·OG·JSON-LD의 기준 URL은 `https://spinekneebs.com/` 입니다.
   패널 뒤에는 `assets/balance-stone.jpg` 를 낮은 불투명도로 깔아 라인 아트와 같은 톤으로 이어지게 했다.
   실제 사진이 준비되면 `.portrait-frame` 안에 `img` 를 넣고 `.portrait-art` 를 지우면 된다.
 - `og-image.jpg` 는 같은 팔레트로 HTML을 렌더링해 만든 1200×630 이미지다
-  (웜 아이보리 + 딥차콜 타이포 + 브론즈 헤어라인).
+  (딥 차콜 + `assets/hero-mood.jpg` 배경 + 크림/샴페인 타이포).
+  생성 소스는 배포 폴더 밖 `sites/tools/og-card.html` 에 있다 (1200×630 뷰포트로 열어 스크린샷).
 
 ## 배포
 
