@@ -23,5 +23,8 @@ Allow: /
 User-agent: Yeti
 Allow: /
 
+# llms.txt (AI 에이전트용 사이트 안내)
+# https://spinekneebs.com/llms.txt
+
 # 사이트맵
 Sitemap: https://spinekneebs.com/sitemap.xml

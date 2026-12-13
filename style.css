@@ -1144,6 +1144,32 @@ body.menu-open { overflow: hidden; }
 .faq-mini a:hover { color: var(--teal-ink); }
 .faq-mini a svg { flex: none; color: var(--teal-soft); }
 
+/* 메인 — 자주 묻는 질문 미니 아코디언 (location.html FAQ와 같은 컴포넌트의 컴팩트 판) */
+.faq-mini--accordion .faq-q {
+  padding: 11px 0;
+  gap: 14px;
+  font-size: .84rem;
+  line-height: 1.55;
+}
+.faq-mini--accordion .faq-icon { flex: none; color: var(--teal-soft); }
+.faq-mini--accordion .faq-item.is-open { background: transparent; }
+.faq-mini--accordion .faq-a p {
+  padding: 0 0 14px;
+  font-size: .82rem;
+  line-height: 1.85;
+}
+.faq-mini-more {
+  display: flex; width: fit-content;
+  align-items: center; gap: 7px;
+  margin-top: 14px;
+  font-size: .76rem;
+  letter-spacing: .01em;
+  color: var(--teal-ink);
+  transition: color .3s var(--ease);
+}
+.faq-mini-more svg { flex: none; color: var(--teal-soft); }
+.faq-mini-more:hover { color: var(--teal-deep); }
+
 /* ---------------------------------------------------------------------
    11. Page hero (하위 페이지) — 계단식 이중 블록 + 대형 아웃라인 워드
    --------------------------------------------------------------------- */
