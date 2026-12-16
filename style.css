@@ -1077,12 +1077,13 @@ body.menu-open { overflow: hidden; }
   position: relative;
   padding-top: clamp(11px, 1.1vw, 14px);
   border-top: 1px solid var(--dark-line);
-  font-size: .83rem;
+  font-size: .85rem;
   font-weight: 500;
   line-height: 1.55;
   letter-spacing: -.005em;
   color: var(--mist);
   word-break: keep-all;
+  text-wrap: balance;
 }
 .philo-points li::before {
   content: ''; position: absolute; left: 0; top: -1px;
