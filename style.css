@@ -1489,6 +1489,19 @@ body.menu-open { overflow: hidden; }
     radial-gradient(90% 70% at 50% 30%, rgba(13, 27, 30, .42), rgba(13, 27, 30, .9) 74%),
     linear-gradient(to bottom, rgba(13, 27, 30, .42), rgba(13, 27, 30, .93));
 }
+.portrait--photo .portrait-frame {
+  justify-content: space-between;
+}
+.portrait--photo .portrait-media img {
+  opacity: 1;
+  object-position: center top;
+  filter: contrast(1.03);
+}
+.portrait--photo .portrait-media::after {
+  background:
+    linear-gradient(to bottom, rgba(13, 27, 30, .48) 0%, transparent 22%),
+    linear-gradient(to top, rgba(13, 27, 30, .92) 0%, rgba(13, 27, 30, .52) 22%, transparent 48%);
+}
 .portrait-frame > *:not(.portrait-media) { position: relative; z-index: 1; }
 .portrait-top {
   display: flex; justify-content: space-between; gap: 16px;
