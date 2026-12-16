@@ -1,7 +1,23 @@
 User-agent: *
 Allow: /
 
-# AI 검색·요약 에이전트 허용 (AEO/GEO)
+# ── 주요 검색 크롤러 (명시 허용) ─────────────────────────────────
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: bingbot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Daumoa
+Allow: /
+
+# ── AI 검색·요약 에이전트 허용 (AEO/GEO) ────────────────────────
 User-agent: GPTBot
 Allow: /
 
@@ -14,13 +30,25 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
-User-agent: Google-Extended
+User-agent: Perplexity-User
 Allow: /
 
 User-agent: ClaudeBot
 Allow: /
 
-User-agent: Yeti
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
 Allow: /
 
 # llms.txt (AI 에이전트용 사이트 안내)

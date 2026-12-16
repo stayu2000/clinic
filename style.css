@@ -1715,6 +1715,18 @@ body.menu-open { overflow: hidden; }
   font-size: .9rem; line-height: 1.9;
   color: var(--ink-2);
 }
+.faq-more-note {
+  margin-top: 22px;
+  font-size: .82rem; line-height: 1.9;
+  color: var(--ink-3);
+  word-break: keep-all;
+}
+.faq-more-note a {
+  color: var(--teal-ink);
+  border-bottom: 1px solid currentColor;
+  transition: color .3s var(--ease), border-color .3s var(--ease);
+}
+.faq-more-note a:hover { color: var(--teal-deep); border-color: transparent; }
 
 /* ---------------------------------------------------------------------
    17. 오시는 길 (location) — 넓은 지도 매스 + 아래로 걸친 정보 리스트
@@ -1881,6 +1893,13 @@ body.menu-open { overflow: hidden; }
   font-size: .8rem; line-height: 1.8;
   color: var(--mist-3);
 }
+.cta-note + .cta-note { margin-top: 10px; }
+.cta-note a {
+  color: var(--mist);
+  border-bottom: 1px solid rgba(232, 242, 244, .3);
+  transition: color .3s var(--ease), border-color .3s var(--ease);
+}
+.cta-note a:hover { border-color: transparent; }
 
 /* ---------------------------------------------------------------------
    19. Footer
@@ -1931,10 +1950,18 @@ body.menu-open { overflow: hidden; }
 .footer-hours > div:last-child { border-bottom: 0; }
 .footer-hours span { color: #6C8389; }
 .footer-hours strong { font-weight: 400; color: #D6E4E8; font-variant-numeric: lining-nums tabular-nums; }
+.footer-legal {
+  margin-top: 34px;
+  padding-top: 22px;
+  border-top: 1px solid rgba(232, 242, 244, .08);
+  font-size: .72rem; line-height: 1.75;
+  color: #93A8AE;
+  word-break: keep-all;
+}
 .footer-bottom {
   display: flex; align-items: baseline; justify-content: space-between;
   gap: 18px; flex-wrap: wrap;
-  padding-top: 24px;
+  padding-top: 18px;
   font-size: .71rem;
   color: #83999F;
 }

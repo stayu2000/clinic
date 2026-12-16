@@ -23,7 +23,7 @@
 
   <!-- ===== Open Graph ===== -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="무척바른한의원 | 부산 광안역 추나·야간진료" />
+  <meta property="og:title" content="무척바른한의원 | 부산 광안역 추나·야간진료 한의원" />
   <meta property="og:description" content="광안역 3번 출구 34m. 평일 밤 8시까지 야간진료, 추나·약침·침·부항·맞춤 첩약으로 통증의 원인부터 살피는 한방 진료입니다." />
   <meta property="og:url" content="https://spinekneebs.com/" />
   <meta property="og:site_name" content="무척바른한의원" />
@@ -36,7 +36,7 @@
   <!-- ===== Twitter Card ===== -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://spinekneebs.com/og-image.jpg" />
-  <meta name="twitter:title" content="무척바른한의원 | 부산 광안역 추나·야간진료" />
+  <meta name="twitter:title" content="무척바른한의원 | 부산 광안역 추나·야간진료 한의원" />
   <meta name="twitter:description" content="평일 밤 8시까지 야간진료. 광안역 3번 출구 34m, 추나·약침·침·부항·맞춤 첩약." />
 
   <!-- ===== GEO / AI 에이전트 최적화 ===== -->
@@ -45,16 +45,23 @@
   <meta name="geo.position" content="35.157770;129.113400" />
   <meta name="ICBM" content="35.157770, 129.113400" />
 
-  <!-- ===== Schema.org 구조화 데이터 (MedicalBusiness / Person / WebSite / WebPage / FAQPage / BreadcrumbList) ===== -->
+  <!-- ===== Schema.org 구조화 데이터 (MedicalClinic / Person / WebSite / WebPage / FAQPage / BreadcrumbList) ===== -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": ["MedicalBusiness", "LocalBusiness"],
+        "@type": [
+          "MedicalClinic",
+          "MedicalBusiness",
+          "LocalBusiness"
+        ],
         "@id": "https://spinekneebs.com/#business",
         "name": "무척바른한의원",
-        "alternateName": ["무척바른한의원 광안역점", "Mucheokbareun Korean Medicine Clinic"],
+        "alternateName": [
+          "무척바른한의원 광안역점",
+          "Mucheokbareun Korean Medicine Clinic"
+        ],
         "description": "부산광역시 수영구 광안동, 광안역 3번 출구 앞에 있는 한의원입니다. 평일 밤 8시까지 야간진료하며, 추나·약침·봉침·침·부항과 맞춤 첩약으로 척추·관절 통증과 교통사고 후유증을 진료합니다. 통증이 생긴 부위와 원인을 먼저 평가하고, 치료는 목적과 반응에 맞춰 조절하며, 설명과 다음 계획까지 함께 안내합니다.",
         "url": "https://spinekneebs.com/",
         "telephone": "+82-51-710-0444",
@@ -72,10 +79,94 @@
           "longitude": "129.113400"
         },
         "openingHoursSpecification": [
-          {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:30", "closes": "20:00"},
-          {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:30", "closes": "14:00"}
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "09:30",
+            "closes": "20:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "09:30",
+            "closes": "14:00"
+          }
         ],
-        "medicalSpecialty": ["한방내과", "한방재활의학과", "침구과", "사상체질과"],
+        "additionalProperty": [
+          {
+            "@type": "PropertyValue",
+            "name": "진료시간",
+            "value": "월-금 09:30-20:00(점심 12:30-14:00), 토 09:30-14:00, 일·공휴일 휴진"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "점심시간",
+            "value": "12:30-14:00 (토요일 제외)"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "휴진일",
+            "value": "일요일·공휴일"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "임시·대체공휴일",
+            "value": "18:00까지 진료"
+          }
+        ],
+        "medicalSpecialty": [
+          "한방내과",
+          "한방재활의학과",
+          "침구과",
+          "사상체질과"
+        ],
+        "availableService": [
+          {
+            "@type": "MedicalTherapy",
+            "name": "추나 치료",
+            "description": "틀어진 척추와 골반의 구조적 불균형을 손으로 교정합니다. 건강보험이 적용됩니다.",
+            "url": "https://spinekneebs.com/treatments.html#chuna"
+          },
+          {
+            "@type": "MedicalTherapy",
+            "name": "약침",
+            "description": "한약재 추출물을 경혈과 통증 부위에 적용합니다. 비급여 항목입니다.",
+            "url": "https://spinekneebs.com/treatments.html#yakchim"
+          },
+          {
+            "@type": "MedicalTherapy",
+            "name": "봉침",
+            "description": "벌침 성분을 활용해 통증·염증 부위를 자극합니다. 비급여 항목입니다.",
+            "url": "https://spinekneebs.com/treatments.html#yakchim"
+          },
+          {
+            "@type": "MedicalTherapy",
+            "name": "침 치료",
+            "description": "경혈을 자극해 혈류와 통증 신호를 조절합니다. 건강보험이 적용됩니다.",
+            "url": "https://spinekneebs.com/treatments.html#chim"
+          },
+          {
+            "@type": "MedicalTherapy",
+            "name": "부항",
+            "description": "뭉친 근육과 어혈을 풀어 순환을 돕습니다. 건강보험이 적용됩니다.",
+            "url": "https://spinekneebs.com/treatments.html#buhang"
+          },
+          {
+            "@type": "MedicalTherapy",
+            "name": "맞춤 첩약",
+            "description": "체질과 증상에 맞춰 처방하는 한약입니다. 첩약 건강보험 2단계 시범사업 기관입니다.",
+            "url": "https://spinekneebs.com/treatments.html#cheobyak"
+          }
+        ],
+        "employee": {
+          "@id": "https://spinekneebs.com/#doctor"
+        },
         "currenciesAccepted": "KRW",
         "paymentAccepted": "현금, 카드, 건강보험, 자동차보험",
         "isAcceptingNewPatients": true,
@@ -94,19 +185,62 @@
             "@type": "EntryPoint",
             "urlTemplate": "https://booking.naver.com/booking/13/bizes/893812",
             "inLanguage": "ko",
-            "actionPlatform": ["http://schema.org/DesktopWebPlatform", "http://schema.org/MobileWebPlatform"]
+            "actionPlatform": [
+              "http://schema.org/DesktopWebPlatform",
+              "http://schema.org/MobileWebPlatform"
+            ]
           },
-          "result": {"@type": "Reservation", "name": "네이버 예약"}
+          "result": {
+            "@type": "Reservation",
+            "name": "네이버 예약"
+          }
         }
       },
       {
         "@type": "Person",
         "@id": "https://spinekneebs.com/#doctor",
         "name": "김현용",
+        "alternateName": "Kim Hyunyong",
         "jobTitle": "한의사 대표원장",
-        "worksFor": {"@id": "https://spinekneebs.com/#business"},
-        "description": "상지대학교 한의학과를 졸업하고 경희대학교 한의과대학원에서 약리학 석사를 마쳤습니다. 척추·관절 통증과 교통사고 후유증을 추나·약침·침·맞춤 첩약으로 진료합니다.",
-        "url": "https://spinekneebs.com/about.html"
+        "url": "https://spinekneebs.com/about.html",
+        "worksFor": {
+          "@id": "https://spinekneebs.com/#business"
+        },
+        "alumniOf": [
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "상지대학교 한의학과"
+          },
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "경희대학교 한의과대학원 약리학"
+          }
+        ],
+        "memberOf": [
+          {
+            "@type": "Organization",
+            "name": "대한한의학회"
+          },
+          {
+            "@type": "Organization",
+            "name": "척추신경추나의학회"
+          },
+          {
+            "@type": "Organization",
+            "name": "한의임상피부과학회"
+          }
+        ],
+        "knowsAbout": [
+          "추나 치료",
+          "약침",
+          "봉침",
+          "침 치료",
+          "부항",
+          "맞춤 첩약",
+          "척추·관절 통증",
+          "교통사고 후유증"
+        ],
+        "description": "김현용 대표원장은 상지대학교 한의학과를 졸업하고 경희대학교 한의과대학원에서 약리학 석사를 마쳤습니다. 전 무척바른한방병원 의무원장을 지냈으며, 척추·관절 통증과 교통사고 후유증을 추나·약침·침·맞춤 첩약으로 진료합니다. 통증이 생긴 부위와 원인을 먼저 평가하고, 치료 계획을 설명하며, 재발을 줄이기 위한 생활 관리까지 안내합니다."
       },
       {
         "@type": "WebSite",
@@ -114,7 +248,9 @@
         "url": "https://spinekneebs.com/",
         "name": "무척바른한의원",
         "inLanguage": "ko-KR",
-        "publisher": {"@id": "https://spinekneebs.com/#business"}
+        "publisher": {
+          "@id": "https://spinekneebs.com/#business"
+        }
       },
       {
         "@type": "WebPage",
@@ -123,10 +259,15 @@
         "name": "무척바른한의원 | 부산 광안역 추나·야간진료 한의원",
         "description": "부산 수영구 광안역 3번 출구 34m, 무척바른한의원입니다. 평일 밤 8시까지 야간진료, 척추·관절 추나와 약침으로 통증의 원인부터 살피는 한방 진료. 네이버 예약과 전화 051-710-0444로 예약하세요.",
         "inLanguage": "ko-KR",
-        "isPartOf": {"@id": "https://spinekneebs.com/#website"},
-        "about": {"@id": "https://spinekneebs.com/#business"},
-        "mainEntity": {"@id": "https://spinekneebs.com/#faq"},
-        "breadcrumb": {"@id": "https://spinekneebs.com/#breadcrumb"},
+        "isPartOf": {
+          "@id": "https://spinekneebs.com/#website"
+        },
+        "about": {
+          "@id": "https://spinekneebs.com/#business"
+        },
+        "breadcrumb": {
+          "@id": "https://spinekneebs.com/#breadcrumb"
+        },
         "primaryImageOfPage": {
           "@type": "ImageObject",
           "url": "https://spinekneebs.com/og-image.jpg",
@@ -134,7 +275,10 @@
           "height": 630
         },
         "datePublished": "2026-12-11",
-        "dateModified": "2026-12-14"
+        "dateModified": "2026-12-16",
+        "mainEntity": {
+          "@id": "https://spinekneebs.com/#faq"
+        }
       },
       {
         "@type": "FAQPage",
@@ -170,7 +314,12 @@
         "@type": "BreadcrumbList",
         "@id": "https://spinekneebs.com/#breadcrumb",
         "itemListElement": [
-          {"@type": "ListItem", "position": 1, "name": "홈", "item": "https://spinekneebs.com/"}
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "홈",
+            "item": "https://spinekneebs.com/"
+          }
         ]
       }
     ]
@@ -610,6 +759,8 @@
           </div>
         </div>
       </div>
+
+      <p class="footer-legal">무척바른한의원 / 부산광역시 수영구 수영로 584, 2층·지하1층 (광안동) / 051-710-0444</p>
 
       <div class="footer-bottom">
         <p>© 2026 무척바른한의원. All rights reserved.</p>
