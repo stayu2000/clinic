@@ -2312,6 +2312,13 @@ body.menu-open { overflow: hidden; }
   .visit-stage { grid-template-columns: 1fr; row-gap: clamp(22px, 3vw, 28px); }
   .shortcut--place { padding-right: 0; }
   .anchor-nav a { flex: 1 1 33.33%; border-bottom: 1px solid var(--line); }
+  .cond-nav a {
+    flex: 1 0 100%;
+    text-align: left;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .cond-nav a:last-child { border-bottom: 0; }
   .cover-row { grid-template-columns: 1fr; gap: 8px; }
   .cover-tag { justify-self: start; }
   .sec-head .sec-meta { grid-column: 1 / 4; }
