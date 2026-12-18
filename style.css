@@ -1481,6 +1481,122 @@ body.menu-open { overflow: hidden; }
   color: var(--ink-3);
 }
 
+/* 질환별 진료 — 치료 블록과 같은 계단 위에 서는 질환 단위 */
+.cond-block {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: clamp(18px, 2.4vw, 40px);
+  padding: clamp(40px, 4.6vw, 64px) 0;
+}
+.cond-block::before {
+  content: ''; position: absolute; left: 0; right: 0; top: 0; height: 1px;
+  background: linear-gradient(to right, var(--teal-deep) 0, var(--line-2) 26%, var(--line) 100%);
+}
+.cond-side {
+  grid-column: 1 / 4;
+  grid-row: 1;
+  position: sticky; top: 110px; align-self: start;
+  padding-top: 4px;
+}
+.cond-side .num {
+  display: block;
+  font-family: var(--latin);
+  font-size: clamp(2.1rem, 3.2vw, 2.9rem);
+  line-height: .9;
+  letter-spacing: .02em;
+  color: rgba(28, 135, 155, .12);
+  -webkit-text-stroke: 1px rgba(28, 135, 155, .4);
+  font-variant-numeric: lining-nums tabular-nums;
+}
+.cond-side h3 {
+  margin-top: 14px;
+  font-family: var(--serif); font-weight: 300;
+  font-size: clamp(1.1rem, 1.5vw, 1.32rem);
+  letter-spacing: -.03em;
+  line-height: 1.5;
+  color: var(--ink);
+}
+.cond-side .cond-treat {
+  display: block;
+  margin-top: 12px;
+  font-size: .68rem; letter-spacing: .08em; line-height: 1.8;
+  color: var(--teal-ink);
+}
+.cond-body { grid-column: 4 / 11; grid-row: 1; }
+.cond-body p {
+  max-width: 62ch;
+  font-size: .9rem; line-height: 1.95;
+  color: var(--ink-2);
+}
+.cond-body p + p { margin-top: 14px; }
+.cond-points-label {
+  margin-top: 26px;
+  font-size: .62rem; letter-spacing: .24em; text-transform: uppercase;
+  color: var(--teal-ink); font-weight: 500;
+}
+.cond-points {
+  margin-top: 10px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: clamp(20px, 3vw, 44px);
+}
+.cond-points li {
+  display: flex; gap: 10px;
+  padding: 9px 0;
+  font-size: .85rem; line-height: 1.7;
+  color: var(--ink-2);
+  border-bottom: 1px solid var(--line);
+}
+.cond-points li::before { content: '—'; color: var(--teal-soft); flex: none; }
+.cond-body .cond-note {
+  margin-top: 18px;
+  font-size: .78rem; line-height: 1.85;
+  color: var(--ink-3);
+}
+
+/* 내원 동선 — 이동 거리를 담는 종이 카드 */
+.cond-area {
+  margin-top: clamp(12px, 2vw, 20px);
+  padding: clamp(24px, 3vw, 38px) clamp(22px, 3vw, 36px) clamp(18px, 2.4vw, 28px);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  box-shadow: 0 40px 70px -60px rgba(6, 22, 26, .5);
+}
+.cond-area-label {
+  font-size: .62rem; letter-spacing: .24em; text-transform: uppercase;
+  color: var(--teal-ink); font-weight: 500;
+}
+.cond-area h3 {
+  margin-top: 12px;
+  font-family: var(--serif); font-weight: 300;
+  font-size: clamp(1.14rem, 1.7vw, 1.42rem);
+  letter-spacing: -.03em;
+  color: var(--ink);
+}
+.cond-area-list {
+  margin-top: 18px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: clamp(24px, 4vw, 64px);
+}
+.cond-area-list li {
+  display: grid; gap: 4px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+.cond-area-list b {
+  font-family: var(--serif); font-weight: 400;
+  font-size: .92rem; letter-spacing: -.02em;
+  color: var(--ink);
+}
+.cond-area-list span { font-size: .83rem; line-height: 1.75; color: var(--ink-2); }
+.cond-area-note {
+  margin-top: 16px;
+  font-size: .78rem; line-height: 1.85;
+  color: var(--ink-3);
+}
+
 /* ---------------------------------------------------------------------
    13. sec-head (내부 페이지 공통 헤더) — 번호 · 제목 · 설명의 계단
    --------------------------------------------------------------------- */
@@ -2227,6 +2343,17 @@ body.menu-open { overflow: hidden; }
   .treat-block,
   .treat-block:nth-of-type(even) { display: block; padding: 34px 0; }
   .treat-block::before { right: 0; }
+
+  .cond-block { display: block; padding: 32px 0; }
+  .cond-side {
+    position: static;
+    display: flex; flex-wrap: wrap; align-items: baseline;
+    column-gap: 14px;
+  }
+  .cond-side .num { font-size: 1.8rem; }
+  .cond-side h3 { margin-top: 0; }
+  .cond-side .cond-treat { flex: 1 0 100%; margin-top: 8px; }
+  .cond-body { margin-top: 18px; }
   .treat-side,
   .treat-block:nth-of-type(even) .treat-side { position: static; text-align: left; padding-left: 0; }
   .treat-side .num { font-size: 2.6rem; }
@@ -2258,6 +2385,8 @@ body.menu-open { overflow: hidden; }
   .sec-head .sec-meta { margin-bottom: 10px; }
   .sec-head .sec-desc { margin-top: 12px; max-width: none; }
   .treat-body ul { grid-template-columns: 1fr; }
+  .cond-points { grid-template-columns: 1fr; }
+  .cond-area-list { grid-template-columns: 1fr; }
   .reviews-grid { grid-template-columns: 1fr; }
   .review-cell + .review-cell { border-left: 0; border-top: 1px solid var(--line); padding-left: 0; }
 }
